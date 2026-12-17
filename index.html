@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deltatek | Delta & Eltek DC Güç Kaynağı Teknik Destek</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #0284c7;
+            --accent-hover: #0369a1;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        /* Header */
+        header { background-color: var(--primary); color: white; padding: 1.25rem 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .logo { font-size: 1.5rem; font-weight: 700; letter-spacing: 0.5px; color: #38bdf8; }
+        .logo span { color: white; }
+        nav a { color: #cbd5e1; text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; transition: color 0.2s; }
+        nav a:hover { color: white; }
+
+        /* Hero */
+        .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: white; padding: 4rem 5%; text-align: center; }
+        .hero h1 { font-size: 2.25rem; margin-bottom: 1rem; }
+        .hero p { color: #cbd5e1; max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; }
+        .badge { display: inline-block; background: rgba(56, 189, 248, 0.15); color: #38bdf8; padding: 0.35rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; border: 1px solid rgba(56, 189, 248, 0.3); }
+
+        /* Main Container */
+        .container { max-width: 1100px; margin: 0 auto; padding: 3rem 5%; }
+        
+        /* Services Grid */
+        .section-title { text-align: center; font-size: 1.75rem; margin-bottom: 2rem; color: var(--primary); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 3.5rem; }
+        .card { background: var(--card); padding: 1.75rem; border-radius: 10px; border: 1px solid var(--border); box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+        .card h3 { color: var(--accent); margin-bottom: 0.75rem; font-size: 1.2rem; }
+        .card p { color: var(--muted); font-size: 0.95rem; }
+
+        /* AI Assistant Box */
+        .ai-section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.04); margin-bottom: 3.5rem; }
+        .ai-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.5rem; }
+        .ai-header h2 { font-size: 1.35rem; color: var(--primary); }
+        .status-dot { display: inline-block; width: 10px; height: 10px; background: #22c55e; border-radius: 50%; margin-right: 6px; }
+        .chat-box { height: 280px; overflow-y: auto; background: #f1f5f9; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.75rem; }
+        .msg { padding: 0.75rem 1rem; border-radius: 8px; max-width: 85%; font-size: 0.95rem; }
+        .msg.bot { background: white; border: 1px solid var(--border); align-self: flex-start; }
+        .msg.user { background: var(--accent); color: white; align-self: flex-end; }
+        .chat-input-group { display: flex; gap: 0.75rem; }
+        .chat-input-group input { flex: 1; padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; outline: none; }
+        .chat-input-group input:focus { border-color: var(--accent); }
+        .btn { background: var(--accent); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+        .btn:hover { background: var(--accent-hover); }
+
+        /* Contact & Footer */
+        .contact-box { background: var(--primary); color: white; border-radius: 12px; padding: 2.5rem; text-align: center; }
+        .contact-box h2 { margin-bottom: 0.75rem; }
+        .contact-box p { color: #cbd5e1; margin-bottom: 1.5rem; }
+        .contact-info { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; font-weight: 500; }
+        footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">DELTA<span>TEK</span></div>
+        <nav>
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#ai-destek">AI Teknik Asistan</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="badge">Endüstriyel & Telekom DC Güç Sistemleri</div>
+        <h1>Delta & Eltek DC Güç Kaynağı Teknik Destek</h1>
+        <p>Rectifier (redresör) modülleri, Smartpack kontrol üniteleri, akü şarj yönetimi ve 24V / -48V DC enerji sistemleri için profesyonel kurulum, arıza tespiti ve mühendislik çözümleri.</p>
+    </section>
+
+    <div class="container">
+        <h2 id="hizmetler" class="section-title">Uzmanlık Alanlarımız</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Eltek Sistem & Kontrol Üniteleri</h3>
+                <p>Flatpack2, CDSC sistemleri, Smartpack2 Master / Basic Industrial ve I/O Monitor kurulumu, parametre ayarları, Boost/Float şarj konfigürasyonu.</p>
+            </div>
+            <div class="card">
+                <h3>Delta DC Güç Sistemleri</h3>
+                <p>Telekom ve endüstriyel tip Delta rectifier modülleri, kontrol ünitesi arıza giderme, sistem kapasite artırımı ve devreye alma hizmetleri.</p>
+            </div>
+            <div class="card">
+                <h3>Saha Bakım & Projelendirme</h3>
+                <p>24VDC ve -48VDC sistem boyutlandırma, pano montajı, seçici anahtar/otomasyon entegrasyonu ve periyodik akü/redresör testleri.</p>
+            </div>
+        </div>
+
+        <!-- Anthropic Claude API Entegrasyon Alanı -->
+        <section id="ai-destek" class="ai-section">
+            <div class="ai-header">
+                <h2>Deltatek AI Teknik Destek Asistanı (Claude)</h2>
+                <span style="font-size: 0.85rem; color: var(--muted);"><span class="status-dot"></span>Anthropic API Hazır</span>
+            </div>
+            <div class="chat-box" id="chatBox">
+                <div class="msg bot">Merhaba! Ben Deltatek Teknik Asistanı. Eltek (Smartpack2, Flatpack2, CDSC) veya Delta DC güç kaynakları, alarm kodları ve bağlantı şemaları hakkında sorunuzu yazabilirsiniz.</div>
+            </div>
+            <div class="chat-input-group">
+                <input type="text" id="userInput" placeholder="Örn: Smartpack2 üzerinde Boost Charge ayarı nasıl yapılır?" onkeypress="if(event.key==='Enter') sendMessage()">
+                <button class="btn" onclick="sendMessage()">Gönder</button>
+            </div>
+        </section>
+
+        <section id="iletisim" class="contact-box">
+            <h2>Teknik Destek & Teklif Talebi</h2>
+            <p>Sistem arızaları, yedek parça veya yeni proje boyutlandırma talepleriniz için bizimle iletişime geçebilirsiniz.</p>
+            <div class="contact-info">
+                <span>E-posta: destek@deltatek.me</span>
+                <span>Web: deltatek.me</span>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Deltatek Enerji & Otomasyon. Tüm hakları saklıdır.
+    </footer>
+
+    <script>
+        // API anahtarını gizli tutmak için kendi Cloudflare Worker / Vercel adresinizi buraya yazacaksınız:
+        const WORKER_API_URL = "https://workers.dev";
+
+        async function sendMessage() {
+            const input = document.getElementById("userInput");
+            const chatBox = document.getElementById("chatBox");
+            const text = input.value.trim();
+            if (!text) return;
+
+            // Kullanıcı mesajını ekrana ekle
+            chatBox.innerHTML += `<div class="msg user">${escapeHtml(text)}</div>`;
+            input.value = "";
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            // Bekleme mesajı
+            const loadingId = "loading-" + Date.now();
+            chatBox.innerHTML += `<div class="msg bot" id="${loadingId}">Yanıt hazırlanıyor...</div>`;
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            try {
+                // Worker henüz bağlanmadıysa bilgilendirme göster
+                if (WORKER_API_URL.includes("SENIN-WORKER-ADRESIN")) {
+                    setTimeout(() => {
+                        document.getElementById(loadingId).innerText = 
+                            "Sistem ön yüzü aktif! Anthropic Claude API anahtarınızı gizli olarak bağlamak için Cloudflare Worker adresinizi koddaki WORKER_API_URL alanına eklemeniz yeterlidir.";
+                    }, 500);
+                    return;
+                }
+
+                const response = await fetch(WORKER_API_URL, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ message: text })
+                });
+
+                const data = await response.json();
+                document.getElementById(loadingId).innerText = data.reply || "Yanıt alınamadı.";
+            } catch (error) {
+                document.getElementById(loadingId).innerText = "Bağlantı hatası oluştu. Lütfen sunucu ayarlarını kontrol edin.";
+            }
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        function escapeHtml(unsafe) {
+            return unsafe.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        }
+    </script>
+</body>
+</html>
